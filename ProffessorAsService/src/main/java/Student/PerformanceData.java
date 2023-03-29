@@ -37,7 +37,7 @@ public class PerformanceData extends javax.swing.JFrame {
                 {"Keanu", "Computing", "The future of the world in computing", "incomplete", "ok", "3.5"},
                 {"Ann", "Engineering", "Lets all build from Engineering", "completed", "Excelent", "5.0"},
                 {"Schwabasky", "Software", "Development from software engineering", "completed", "Intresting", "4.9"},
-                {"Argo", "Development", "The history of development of major cities", "completed", "Just Ok ", null},
+                {"Argo", "Development", "The history of development of major cities", "completed", "Just Ok ", "5.0"},
                 {null, null, null, null, null, null}
             },
             new String [] {
